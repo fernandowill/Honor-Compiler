@@ -1,0 +1,39 @@
+Rodar o codigo:
+    1 - Escrever no teste.honor;
+    2 - dar make no terminal;
+    3 - abrir o teste.c para ver o codigo em C;
+    4 - ./teste para compilar o teste.c
+
+
+print("TEXTO", VAR, "TEXTO 2", VAR, "\n"); - "\n" funciona - 
+println(), mesmo esquema que o print, mas com a quebra de linha no final embutida.
+scan(VAR, VAR);
+
+// BOOL é feito com o int, sendo 1 ou 0 para True False respectivamente, mas é printado True or false
+
+Controle de laço normal
+
+
+for - Os 3 campos são opcionais, podendo deixar até: for(;;){};
+switch (opcao){
+    case 'X':
+        ...
+    case 'Y':
+        ...
+    default:
+        print("deu erro");
+}
+
+
+String dinamica e consertada
+break; e continue;
+Operadores Unarios e Compostos; ++ -- += -= /= *=
+
+matrizes com zero fill
+inicializar variaveis dentro do FOR,
+
+EXTRAS:
+Inferência de Tipos - Var x = 30;
+SQRT(n);
+Potenciação: N ** Y
+foreach ( tipo X in )
