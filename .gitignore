@@ -1,0 +1,14 @@
+# Saidas do Flex/Bison
+lex.yy.c
+y.tab.c
+y.tab.h
+
+# Compilador e executaveis
+glf
+glf.exe
+teste
+teste.exe
+
+# Codigo C gerado
+teste.c
+out*.c
